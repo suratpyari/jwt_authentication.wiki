@@ -1,4 +1,4 @@
-{| {{table}}
+| {{table}}
 | align="center" style="background:#f0f0f0;"|'''Url'''
 | align="center" style="background:#f0f0f0;"|'''Description'''
 | align="center" style="background:#f0f0f0;"|'''Parameters'''
@@ -324,4 +324,4 @@
 | /users/sign_out.json[Delete]||User sign_out ||{Auth token is not given}||Completed 204 No Content {console}||{error :false}
 |-
 | 
-|}
+|
